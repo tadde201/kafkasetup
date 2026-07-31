@@ -1,4 +1,6 @@
 -- Databricks notebook source
+---Tadde test
+
 CREATE OR REPLACE TEMP VIEW medical_claim_data
 AS 
 SELECT  path,

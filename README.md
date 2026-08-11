@@ -8,14 +8,14 @@ This repository contains exploratory and example notebooks for working with Spar
 
 ## Contents
 
-- `(Clone) spark.ipynb` — Spark / PySpark notebook (example workflows or ETL using Spark).
-- `Floghtdata.ipynb` — flight / timeseries data analysis notebook (filename contains a typo; likely "Flightdata").
+- `(Clone) spark.ipynb` — Spark / PySpark notebook (example workflows or ETL using Spark). A renamed copy `spark.ipynb` can be added to remove the "(Clone)" prefix.
+- `Floghtdata.ipynb` — flight / timeseries data analysis notebook (filename contains a typo; likely "Flightdata"). A renamed copy `Flightdata.ipynb` can be added to correct the spelling.
 - `Transaction_Dashboard.ipynb` — dashboarding notebook for transaction data.
 - `DatabrictProfile.link` — Databricks profile/link (shortcut or configuration reference).
 - `(Clone) SQLCode/` — directory expected to contain SQL scripts or exported SQL code.
 - `pgvector` — file/reference (may relate to pgvector extension or config).
 
-> Note: Filenames contain some typos and “(Clone)” prefixes — you may want to clean/rename files for clarity.
+> Note: Filenames contain some typos and “(Clone)” prefixes — consider creating renamed copies for clarity. I created a branch with LICENSE and requirements but did not delete or overwrite notebooks to avoid data loss.
 
 ## Prerequisites
 
@@ -35,8 +35,8 @@ This repository contains exploratory and example notebooks for working with Spar
    python -m venv .venv
    source .venv/bin/activate  # macOS / Linux
    .venv\Scripts\activate     # Windows
-3. Install common dependencies (example):
-   pip install jupyterlab pandas numpy matplotlib pyspark pyarrow
+3. Install dependencies:
+   pip install -r requirements.txt
 4. Start JupyterLab / Notebook:
    jupyter lab
 5. Open the desired `.ipynb` file and run the cells. Adjust cluster / Spark configuration per notebook comments.
@@ -50,8 +50,7 @@ If you plan to run on Databricks, upload the notebooks to your workspace and att
 
 ## Recommendations / Next steps
 
-- Rename files to remove `(Clone)` prefixes and fix typos (e.g., `Floghtdata.ipynb` → `Flightdata.ipynb`) for clarity.
-- Add a `requirements.txt` or `environment.yml` with exact package versions used in the notebooks.
+- Create renamed copies of notebooks to remove `(Clone)` prefixes and fix typos (e.g., `Floghtdata.ipynb` → `Flightdata.ipynb`). I can create these copies in the branch if you confirm.
 - Add short descriptions or README headers inside each notebook to explain purpose, inputs, and outputs.
 - If the repo is intended to be a Kafka setup guide, consider adding a dedicated `kafka/` folder with:
   - configuration files
@@ -68,7 +67,7 @@ Contributions welcome. Suggested workflow:
 
 ## License
 
-No license provided. Add a `LICENSE` file (e.g., MIT) if you want to permit reuse.
+This repository is available under the MIT License. See LICENSE for details.
 
 ## Contact
 

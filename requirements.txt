@@ -1,0 +1,8 @@
+jupyterlab
+pandas
+numpy
+matplotlib
+pyspark
+pyarrow
+kafka-python
+sqlalchemy

@@ -1,0 +1,17 @@
+{
+	"name": "SqlservertoBlobstorage",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "AzureSqlDatabase",
+		"typeProperties": {
+			"server": "adfs.database.windows.net",
+			"database": "Projects",
+			"encrypt": "mandatory",
+			"trustServerCertificate": false,
+			"authenticationType": "SQL",
+			"userName": "tadde",
+			"encryptedCredential": "ew0KICAiVmVyc2lvbiI6ICIyMDE3LTExLTMwIiwNCiAgIlByb3RlY3Rpb25Nb2RlIjogIktleSIsDQogICJTZWNyZXRDb250ZW50VHlwZSI6ICJQbGFpbnRleHQiLA0KICAiQ3JlZGVudGlhbElkIjogIkRBVEFGQUNUT1JZQDNEQzhFMDE5LTc3NTUtNDU0Mi1BM0E4LUI4MkYwOEQ4NjBGMV8yYWYzZTVkZC1lZmU4LTRkMjItOTgyZC1jMTFhMmUyNTYwNjQiDQp9"
+		}
+	}
+}

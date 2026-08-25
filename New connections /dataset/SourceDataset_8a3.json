@@ -1,0 +1,70 @@
+{
+	"name": "SourceDataset_8a3",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "SqlservertoBlobstorage",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "AzureSqlTable",
+		"schema": [
+			{
+				"name": "ProductKey",
+				"type": "nvarchar"
+			},
+			{
+				"name": "OrderDate",
+				"type": "nvarchar"
+			},
+			{
+				"name": "CustomerKey",
+				"type": "nvarchar"
+			},
+			{
+				"name": "SalesTerritoryKey",
+				"type": "nvarchar"
+			},
+			{
+				"name": "SalesOrderNumber",
+				"type": "nvarchar"
+			},
+			{
+				"name": "SalesOrderLineNumber",
+				"type": "nvarchar"
+			},
+			{
+				"name": "OrderQuantity",
+				"type": "nvarchar"
+			},
+			{
+				"name": "DiscountAmount",
+				"type": "nvarchar"
+			},
+			{
+				"name": "ProductStandardCost",
+				"type": "nvarchar"
+			},
+			{
+				"name": "SalesAmount",
+				"type": "nvarchar"
+			},
+			{
+				"name": "Territories.Region",
+				"type": "nvarchar"
+			},
+			{
+				"name": "Territories.Country",
+				"type": "nvarchar"
+			},
+			{
+				"name": "Territories.Continent",
+				"type": "nvarchar"
+			}
+		],
+		"typeProperties": {
+			"schema": "dbo",
+			"table": "AzureBlobStorageFile"
+		}
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}

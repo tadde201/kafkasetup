@@ -1,0 +1,70 @@
+{
+	"name": "Json2",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "AzureBlobStorage1",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "Json",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobStorageLocation",
+				"fileName": "flight-time.json",
+				"folderPath": "dataset_ch7",
+				"container": "azurecsv"
+			}
+		},
+		"schema": {
+			"type": "object",
+			"properties": {
+				"FL_DATE": {
+					"type": "string"
+				},
+				"OP_CARRIER": {
+					"type": "string"
+				},
+				"OP_CARRIER_FL_NUM": {
+					"type": "integer"
+				},
+				"ORIGIN": {
+					"type": "string"
+				},
+				"ORIGIN_CITY_NAME": {
+					"type": "string"
+				},
+				"DEST": {
+					"type": "string"
+				},
+				"DEST_CITY_NAME": {
+					"type": "string"
+				},
+				"CRS_DEP_TIME": {
+					"type": "integer"
+				},
+				"DEP_TIME": {
+					"type": "integer"
+				},
+				"WHEELS_ON": {
+					"type": "integer"
+				},
+				"TAXI_IN": {
+					"type": "integer"
+				},
+				"CRS_ARR_TIME": {
+					"type": "integer"
+				},
+				"ARR_TIME": {
+					"type": "integer"
+				},
+				"CANCELLED": {
+					"type": "integer"
+				},
+				"DISTANCE": {
+					"type": "integer"
+				}
+			}
+		}
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}

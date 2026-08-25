@@ -1,0 +1,79 @@
+{
+	"name": "dataflow1",
+	"properties": {
+		"type": "MappingDataFlow",
+		"typeProperties": {
+			"sources": [
+				{
+					"dataset": {
+						"referenceName": "Json2",
+						"type": "DatasetReference"
+					},
+					"name": "dfsrc"
+				}
+			],
+			"sinks": [
+				{
+					"linkedService": {
+						"referenceName": "DTFL",
+						"type": "LinkedServiceReference"
+					},
+					"name": "sink1",
+					"rejectedDataLinkedService": {
+						"referenceName": "linkedService1",
+						"type": "LinkedServiceReference"
+					}
+				}
+			],
+			"transformations": [
+				{
+					"name": "rank1"
+				},
+				{
+					"name": "filter1"
+				}
+			],
+			"scriptLines": [
+				"source(output(",
+				"          FL_DATE as string,",
+				"          OP_CARRIER as string,",
+				"          OP_CARRIER_FL_NUM as integer,",
+				"          ORIGIN as string,",
+				"          ORIGIN_CITY_NAME as string,",
+				"          DEST as string,",
+				"          DEST_CITY_NAME as string,",
+				"          CRS_DEP_TIME as integer,",
+				"          DEP_TIME as integer,",
+				"          WHEELS_ON as integer,",
+				"          TAXI_IN as integer,",
+				"          CRS_ARR_TIME as integer,",
+				"          ARR_TIME as integer,",
+				"          CANCELLED as integer,",
+				"          DISTANCE as integer",
+				"     ),",
+				"     allowSchemaDrift: false,",
+				"     validateSchema: true,",
+				"     ignoreNoFilesFound: false,",
+				"     documentForm: 'documentPerLine') ~> dfsrc",
+				"filter1 rank(desc(DISTANCE, true),",
+				"     output(Distance as long)) ~> rank1",
+				"dfsrc filter(DEST==\"ATL\") ~> filter1",
+				"rank1 sink(allowSchemaDrift: true,",
+				"     validateSchema: false,",
+				"     format: 'table',",
+				"     store: 'sqlserver',",
+				"     schemaName: 'Projects',",
+				"     tableName: 'flightdata',",
+				"     insertable: true,",
+				"     updateable: false,",
+				"     deletable: false,",
+				"     upsertable: false,",
+				"     recreate: true,",
+				"     skipDuplicateMapInputs: true,",
+				"     skipDuplicateMapOutputs: true,",
+				"     saveOrder: 1,",
+				"     errorHandlingOption: 'stopOnFirstError') ~> sink1"
+			]
+		}
+	}
+}

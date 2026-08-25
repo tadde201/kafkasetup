@@ -1,0 +1,17 @@
+{
+	"name": "DestinationDataset_83w",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "AzureSqlDatabase2",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "AzureSqlTable",
+		"schema": [],
+		"typeProperties": {
+			"schema": "dbo",
+			"table": "AzureBlobStorageFile"
+		}
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}

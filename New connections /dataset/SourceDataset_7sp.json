@@ -1,0 +1,27 @@
+{
+	"name": "SourceDataset_7sp",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "AzureSqlDatabase3",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "AzureSqlTable",
+		"schema": [
+			{
+				"name": "Territories.Region",
+				"type": "nvarchar"
+			},
+			{
+				"name": "number_product",
+				"type": "int",
+				"precision": 10
+			}
+		],
+		"typeProperties": {
+			"schema": "dbo",
+			"table": "FactSalesView"
+		}
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}
